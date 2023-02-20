@@ -30,3 +30,4 @@ Info Boxes support [Java Formatting Codes](https://minecraft.fandom.com/wiki/For
 Examples:
 - `{XP}/{XP_MAX}` - The visible result will be your current about of XP and your needed XP to level up separated with `/` symbol.
 - `&c{X}  &9{Y}  &a{Z}`- Your current coordinates colored in red blue and green respectively.
+For community made Info Boxes, visit the Wynntils Discord.
