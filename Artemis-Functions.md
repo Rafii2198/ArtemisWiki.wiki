@@ -16,8 +16,17 @@ FUNCTION_NAME(ARG1;ARG2;...;ARGX:FORMAT)
   - The default format is `:0`
 
 # Data Types
-Several data types can be used by Funtions, providing a wrong type than expected will result in an error.
+Several data types can be used by Functions, providing a wrong type than expected will result in an error.
 The list of data types:
 - String - Text, must be wrapped in quotation marks (`""`). Example: `"Hello Artemis!"`
 - Number - A decimal number. Decimal places are indicated via dot (`.`). Example `123.006`
 - Boolean - Either `true` or `false`.
+
+# Usage in Info Boxes
+Info Boxes contain an `content` config value, this value is displayed as text in the appropriate Info Box.
+Everything wrapped in curly brackets (`{}`) will evaluate into normal text, that functions as well mathematical operations
+Info Boxes support [Java Formatting Codes](https://minecraft.fandom.com/wiki/Formatting_codes#Color_codes), except the Section Sign (`§`) is replaced by Ampersand (`&`).
+
+Examples:
+- `{XP}/{XP_MAX}` - The visible result will be your current about of XP and your needed XP to level up separated with `/` symbol.
+- `&c{X}  &9{Y}  &a{Z}`- Your current coordinates colored in red blue and green respectively.
