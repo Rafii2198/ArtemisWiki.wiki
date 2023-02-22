@@ -1,4 +1,17 @@
-Welcome to the Artemis project wiki!
+# Welcome to the Artemis project wiki!
+
+## For Users
+
+### Function Compendium
+
+* [[Artemis Functions]]
+  * [[Artemis Functions List]]
+
+### Migrating from Legacy
+
+* [[]] 
+
+## For Developers
 
 ### Developer resources
 
